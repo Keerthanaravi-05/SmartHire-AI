@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<title>My Profile - SmartHire AI</title>
+
+<style>
+
+body{
+    font-family:Arial;
+    background:#f4f6f9;
+}
+
+
+.container{
+
+    width:450px;
+    margin:50px auto;
+    background:white;
+    padding:30px;
+    border-radius:10px;
+    box-shadow:0 5px 10px #ccc;
+
+}
+
+
+h1{
+    text-align:center;
+    color:#0d6efd;
+}
+
+
+input{
+
+    width:100%;
+    padding:12px;
+    margin:10px 0;
+    border:1px solid #ccc;
+    border-radius:5px;
+
+}
+
+
+button{
+
+    width:100%;
+    padding:12px;
+    background:#0d6efd;
+    color:white;
+    border:none;
+    border-radius:5px;
+    font-size:16px;
+
+}
+
+
+button:hover{
+
+    background:#084298;
+
+}
+
+
+.back{
+
+    text-align:center;
+    margin-top:20px;
+
+}
+
+</style>
+
+</head>
+
+
+<body>
+
+
+<div class="container">
+
+
+<h1>👤 My Profile</h1>
+
+
+<form action="/update-profile" method="POST">
+
+
+<input type="hidden" 
+name="id" 
+value="<%= user.id %>">
+
+
+<label>Full Name</label>
+
+<input 
+type="text"
+name="fullname"
+value="<%= user.fullname %>"
+required>
+
+
+<label>Email</label>
+
+<input 
+type="email"
+name="email"
+value="<%= user.email %>"
+required>
+
+
+
+<label>Username</label>
+
+<input 
+type="text"
+name="username"
+value="<%= user.username %>"
+required>
+
+
+
+<label>Password</label>
+
+<input 
+type="password"
+name="password"
+value="<%= user.password %>"
+required>
+
+
+
+<button type="submit">
+Update Profile
+</button>
+
+
+</form>
+
+
+
+<div class="back">
+
+<a href="/dashboard.html">
+
+<button>
+⬅ Back to Dashboard
+</button>
+
+</a>
+
+</div>
+
+
+
+</div>
+
+
+</body>
+
+</html>

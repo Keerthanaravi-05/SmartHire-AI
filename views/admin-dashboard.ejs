@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SmartHire AI - Admin Dashboard</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial,sans-serif;
+}
+
+body{
+background:#f4f6f9;
+}
+
+header{
+background:#1e3c72;
+color:white;
+padding:20px;
+text-align:center;
+font-size:28px;
+font-weight:bold;
+}
+
+.container{
+width:90%;
+margin:30px auto;
+}
+
+.cards{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+gap:20px;
+}
+
+.card{
+background:white;
+padding:25px;
+border-radius:10px;
+box-shadow:0 4px 10px rgba(0,0,0,.2);
+text-align:center;
+transition:.3s;
+}
+
+.card:hover{
+transform:translateY(-5px);
+}
+
+.card h2{
+font-size:18px;
+margin-bottom:15px;
+color:#444;
+}
+
+.card h1{
+font-size:40px;
+color:#1e3c72;
+}
+
+.buttons{
+margin-top:40px;
+display:flex;
+justify-content:center;
+gap:20px;
+flex-wrap:wrap;
+}
+
+.buttons a{
+text-decoration:none;
+background:#1e3c72;
+color:white;
+padding:15px 25px;
+border-radius:8px;
+font-size:18px;
+transition:.3s;
+}
+
+.buttons a:hover{
+background:#16325c;
+}
+
+.footer{
+margin-top:50px;
+text-align:center;
+color:#666;
+font-size:14px;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+
+SmartHire AI - Admin Dashboard
+
+</header>
+
+<div class="container">
+
+<div class="cards">
+
+<div class="card">
+<h2>Total Candidates</h2>
+<h1><%= totalCandidates %></h1>
+</div>
+
+<div class="card">
+<h2>Total Resumes</h2>
+<h1><%= totalResumes %></h1>
+</div>
+
+<div class="card">
+<h2>Shortlisted</h2>
+<h1><%= shortlisted %></h1>
+</div>
+
+<div class="card">
+<h2>Pending</h2>
+<h1><%= pending %></h1>
+</div>
+
+</div>
+
+<div class="buttons">
+
+<a href="/admin">Manage Candidates</a>
+
+<a href="/">Home</a>
+
+</div>
+
+<div class="footer">
+
+© 2025 SmartHire AI | Admin Panel
+
+</div>
+
+</div>
+
+</body>
+</html>

@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>SmartHire AI - Admin Panel</title>
+    <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <h1>👨‍💼 SmartHire AI - Admin Panel</h1>
+
+    <h2>Registered Candidates</h2>
+
+    <form action="/admin" method="GET">
+        <input type="text" name="search" placeholder="Search by Username">
+        <button type="submit">🔍 Search</button>
+    </form>
+
+    <br>
+
+    <table>
+
+        <tr>
+            <th>ID</th>
+            <th>Full Name</th>
+            <th>Email</th>
+            <th>Username</th>
+            <th>Edit</th>
+            <th>Delete</th>
+        </tr>
+
+        <% if(users.length > 0){ %>
+
+        <% users.forEach(function(user){ %>
+
+        <tr>
+            <td><%= user.id %></td>
+            <td><%= user.fullname %></td>
+            <td><%= user.email %></td>
+            <td><%= user.username %></td>
+
+            <td>
+                <a href="/edit/<%= user.id %>">
+                    <button type="button">✏️ Edit</button>
+                </a>
+            </td>
+
+            <td>
+                <a href="/delete/<%= user.id %>" onclick="return confirm('Delete this user?')">
+                    <button type="button">🗑 Delete</button>
+                </a>
+            </td>
+
+        </tr>
+
+        <% }) %>
+
+        <% } else { %>
+
+        <tr>
+            <td colspan="6">No Users Found</td>
+        </tr>
+
+        <% } %>
+
+    </table>
+
+    <br>
+
+    <a href="/dashboard.html">
+        <button type="button">⬅ Back to Dashboard</button>
+    </a>
+
+</div>
+
+</body>
+</html>

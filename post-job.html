@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Post Job - SmartHire AI</title>
+
+<style>
+body{
+font-family:Arial;
+background:#f4f6f9;
+}
+
+.container{
+width:500px;
+margin:50px auto;
+background:white;
+padding:30px;
+border-radius:10px;
+box-shadow:0 5px 10px #ccc;
+}
+
+input,textarea{
+width:100%;
+padding:12px;
+margin:10px 0;
+}
+
+button{
+background:#0d6efd;
+color:white;
+padding:12px 25px;
+border:none;
+border-radius:5px;
+}
+</style>
+
+</head>
+
+<body>
+
+<div class="container">
+
+<h2>🏢 Post New Job</h2>
+
+<form action="/post-job" method="POST">
+
+<input type="text" name="company_name" placeholder="Company Name">
+
+<input type="text" name="job_title" placeholder="Job Title">
+
+<input type="text" name="skills" placeholder="Required Skills">
+
+<input type="text" name="experience" placeholder="Experience">
+
+<input type="text" name="salary" placeholder="Salary">
+
+<textarea name="description" placeholder="Job Description"></textarea>
+
+<button type="submit">
+Post Job
+</button>
+
+</form>
+
+</div>
+
+</body>
+</html>

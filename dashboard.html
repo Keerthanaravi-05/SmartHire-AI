@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Dashboard - SmartHire AI</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>🤖 SmartHire AI</h1>
+
+    <h2>Welcome to Dashboard</h2>
+
+    <p><b>Login Successful ✅</b></p>
+
+    <hr>
+
+    <h2>📄 Resume Upload</h2>
+
+    <form action="/upload" method="POST" enctype="multipart/form-data">
+
+        <input type="file" name="resume" accept=".pdf,.doc,.docx" required>
+
+        <br><br>
+
+        <button type="submit">Upload Resume</button>
+
+    </form>
+
+    <br>
+
+    <a href="/analysis.html">
+        <button>🤖 AI Resume Analysis</button>
+    </a>
+<br><br>
+<br><br>
+
+<a href="/profile">
+<button>
+👤 My Profile
+</button>
+</a>
+
+<a href="/jobs.html">
+    <button>💼 Available Jobs</button>
+</a>
+    <br><br>
+
+    <br><br>
+
+    <a href="/">
+        <button>🏠 Home</button>
+    </a>
+
+    <br><br>
+
+    <a href="/login.html">
+        <button>🚪 Logout</button>
+    </a>
+
+</div>
+
+</body>
+</html>

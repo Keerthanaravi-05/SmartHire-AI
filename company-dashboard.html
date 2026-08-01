@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SmartHire AI - Company Dashboard</title>
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial,sans-serif;
+}
+
+body{
+background:#f4f6f9;
+}
+
+header{
+background:#0d6efd;
+color:white;
+padding:20px;
+text-align:center;
+font-size:28px;
+font-weight:bold;
+}
+
+.container{
+width:90%;
+margin:30px auto;
+}
+
+.cards{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+gap:20px;
+}
+
+.card{
+background:white;
+padding:25px;
+border-radius:10px;
+box-shadow:0 5px 10px rgba(0,0,0,.2);
+text-align:center;
+transition:.3s;
+}
+
+.card:hover{
+transform:translateY(-5px);
+}
+
+.card h2{
+margin-bottom:15px;
+color:#333;
+}
+
+.card p{
+font-size:32px;
+font-weight:bold;
+color:#0d6efd;
+}
+
+.actions{
+margin-top:40px;
+display:flex;
+justify-content:center;
+gap:20px;
+flex-wrap:wrap;
+}
+
+.actions a{
+text-decoration:none;
+background:#0d6efd;
+color:white;
+padding:15px 25px;
+border-radius:8px;
+font-size:18px;
+}
+
+.actions a:hover{
+background:#084298;
+}
+
+footer{
+margin-top:50px;
+text-align:center;
+padding:20px;
+color:#666;
+}
+</style>
+
+</head>
+<body>
+
+<header>
+SmartHire AI - Company Dashboard
+</header>
+
+<div class="container">
+
+<div class="cards">
+
+<div class="card">
+<h2>Total Jobs</h2>
+<p>10</p>
+</div>
+
+<div class="card">
+<h2>Applications</h2>
+<p>125</p>
+</div>
+
+<div class="card">
+<h2>Shortlisted</h2>
+<p>35</p>
+</div>
+
+<div class="card">
+<h2>Rejected</h2>
+<p>90</p>
+</div>
+
+</div>
+
+<div class="actions">
+    <a href="/post-job.html">
+Post Job
+</a>
+
+<a href="/analysis.html">Resume Analysis</a>
+
+<a href="/admin">View Candidates</a>
+
+<a href="/">Logout</a>
+
+</div>
+
+</div>
+
+<footer>
+
+© 2025 SmartHire AI | Company Dashboard
+
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<title>Available Jobs - SmartHire AI</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial;
+}
+
+body{
+    background:#f4f6f9;
+}
+
+
+header{
+    background:#0d6efd;
+    color:white;
+    padding:20px;
+    text-align:center;
+    font-size:28px;
+    font-weight:bold;
+}
+
+
+.container{
+    width:90%;
+    margin:30px auto;
+}
+
+
+.job-card{
+
+    background:white;
+    padding:25px;
+    margin:20px 0;
+    border-radius:10px;
+    box-shadow:0 5px 10px rgba(0,0,0,0.2);
+
+}
+
+
+.job-card h2{
+
+    color:#0d6efd;
+    margin-bottom:15px;
+
+}
+
+
+.job-card p{
+
+    margin:10px 0;
+    font-size:16px;
+
+}
+
+
+button{
+
+    background:#0d6efd;
+    color:white;
+    border:none;
+    padding:12px 25px;
+    border-radius:8px;
+    cursor:pointer;
+    font-size:16px;
+
+}
+
+
+button:hover{
+
+    background:#084298;
+
+}
+
+
+.back{
+
+    margin-top:30px;
+
+}
+
+
+</style>
+
+
+</head>
+
+
+<body>
+
+
+<header>
+
+💼 SmartHire AI - Available Jobs
+
+</header>
+
+
+
+<div class="container">
+
+
+<h2>Latest Job Openings</h2>
+
+
+<div id="jobs">
+
+
+<p>Loading Jobs...</p>
+
+
+</div>
+
+
+
+<div class="back">
+
+<a href="/dashboard.html">
+
+<button>
+⬅ Back to Dashboard
+</button>
+
+</a>
+
+</div>
+
+
+</div>
+
+
+
+
+<script>
+
+
+fetch("/jobs")
+
+.then(response => response.json())
+
+
+.then(jobs => {
+
+
+let html="";
+
+
+if(jobs.length === 0){
+
+html="<h3>No Jobs Available</h3>";
+
+}
+
+else{
+
+
+jobs.forEach(job => {
+
+
+html += `
+
+
+<div class="job-card">
+
+
+<h2>${job.job_title}</h2>
+
+
+<p>
+<b>Company:</b> ${job.company_name}
+</p>
+
+
+<p>
+<b>Required Skills:</b> ${job.skills}
+</p>
+
+
+<p>
+<b>Experience:</b> ${job.experience}
+</p>
+
+
+<p>
+<b>Salary:</b> ${job.salary}
+</p>
+
+
+<p>
+<b>Description:</b> ${job.description}
+</p>
+
+
+
+<button onclick="applyJob(${job.id})">
+
+Apply Now
+
+</button>
+
+
+
+</div>
+
+
+`;
+
+
+});
+
+
+}
+
+
+document.getElementById("jobs").innerHTML=html;
+
+
+})
+
+
+.catch(error=>{
+
+
+document.getElementById("jobs").innerHTML=
+
+"<h3>Error Loading Jobs</h3>";
+
+
+});
+
+
+
+
+
+function applyJob(id){
+
+
+alert("Job Applied Successfully!");
+
+
+}
+
+
+
+</script>
+
+
+
+</body>
+
+</html>

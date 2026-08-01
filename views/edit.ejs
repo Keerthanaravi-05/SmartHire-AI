@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Edit User</title>
+    <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+
+<div class="container">
+
+<h1>✏️ Edit Candidate</h1>
+
+<form action="/update/<%= user.id %>" method="POST">
+
+    <input type="text" name="fullname" value="<%= user.fullname %>" required>
+
+    <input type="email" name="email" value="<%= user.email %>" required>
+
+    <input type="text" name="username" value="<%= user.username %>" required>
+
+    <input type="password" name="password" value="<%= user.password %>" required>
+
+    <button type="submit">💾 Update User</button>
+
+</form>
+
+<br>
+
+<a href="/admin">
+    <button type="button">⬅ Back</button>
+</a>
+
+</div>
+
+</body>
+</html>
