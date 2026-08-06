@@ -1,12 +1,11 @@
 const mysql = require("mysql2");
-
 const connection = mysql.createConnection({
-    host: "localhost",
-    user: "root",
-    password: "keerthana@2005",
-    database: "smarthire"
+    host: process.env.MYSQLHOST || "localhost",
+    user: process.env.MYSQLUSER || "root",
+    password: process.env.MYSQLPASSWORD || "keerthana@2005",
+    database: process.env.MYSQLDATABASE || "smarthire",
+    port: process.env.MYSQLPORT || 3306
 });
-
 connection.connect((err) => {
     if (err) {
         console.log("❌ Database Connection Failed");
@@ -15,5 +14,4 @@ connection.connect((err) => {
         console.log("✅ MySQL Connected Successfully");
     }
 });
-
 module.exports = connection;
